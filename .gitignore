@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+!.env.example
+!.env.test.example
+*.log
+.DS_Store
+
+# Local Prisma assistant guidance; developer tooling, not application templates.
+.agents/skills/prisma-*/
+.claude/skills/prisma-*/
+.cursor/skills/prisma-*/
+.devin/skills/prisma-*/
+config.bat
